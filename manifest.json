@@ -1,0 +1,12 @@
+{
+	"name": "YouTube Subscription ListView",
+	"description": "Trying to re-enable the subscription list layout",
+	"version": "1.0",
+	"manifest_version": 3,
+	"content_scripts": [
+		{
+			"matches": ["https://www.youtube.com/*"],
+			"js": ["content.js"]
+		}
+	]
+}
